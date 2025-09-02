@@ -1,0 +1,47 @@
+.box{
+    width: 400px;
+    height: 880px;
+    background-color: aquamarine;
+    outline: 1px solid red;
+}
+
+.text{
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.17;
+    letter-spacing: 0.42px;
+    color: purple;
+}
+
+@media screen and (min-width: 700px){
+    .box{
+        width: 70%;
+        height: 900px;
+        background-color: blueviolet;
+        outline: 2px solid saddlebrown;
+    }
+    .text{
+        font-size: 45px;
+        font-style: normal;
+        font-weight: 700;
+        color: bisque;
+        transform: translateY(300px) rotate(-90deg);
+    }
+}
+
+@media screen and (min-width: 1200px){
+    .box{
+        width: 75%;
+        height: 500px;
+        background-color: rgb(226, 226, 43);
+        outline: 1px solid rgb(28, 140, 251);
+    }
+    .text{
+        font-size: 45px;
+        font-style: normal;
+        font-weight: 700;
+        color: rgb(255, 196, 196);
+        transform: skew(10deg) rotate(-70deg);
+    }
+}
